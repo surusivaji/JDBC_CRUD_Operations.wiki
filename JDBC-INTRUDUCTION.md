@@ -8,8 +8,8 @@
        3. JDBC API
        4. Database application
 5. If we want to connect java application with database application we have to perform certain steps
-step-1: establishing the connection
-step-2: creating a platform
-step-3: executing the query
-step-4: processing the resultant data
-step-5: close the connection
+* step-1: establishing the connection
+* step-2: creating a platform
+* step-3: executing the query
+* step-4: processing the resultant data
+* step-5: close the connection
